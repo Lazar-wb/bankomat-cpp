@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/Lazar/OneDrive/Desktop/projekti/bankomat/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -isystem C:/msys64/ucrt64/include/qt6/QtWidgets -isystem C:/msys64/ucrt64/include/qt6 -isystem C:/msys64/ucrt64/include/qt6/QtCore -isystem C:/msys64/ucrt64/share/qt6/mkspecs/win32-g++ -isystem C:/msys64/ucrt64/include/qt6/QtGui -std=gnu++20 -o CMakeFiles\\bankomat.dir\\main.cpp.obj -c C:\\Users\\Lazar\\OneDrive\\Desktop\\projekti\\bankomat\\main.cpp",
+  "file": "C:/Users/Lazar/OneDrive/Desktop/projekti/bankomat/main.cpp",
+  "output": "C:/Users/Lazar/OneDrive/Desktop/projekti/bankomat/build/CMakeFiles/bankomat.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Lazar/OneDrive/Desktop/projekti/bankomat/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -isystem C:/msys64/ucrt64/include/qt6/QtWidgets -isystem C:/msys64/ucrt64/include/qt6 -isystem C:/msys64/ucrt64/include/qt6/QtCore -isystem C:/msys64/ucrt64/share/qt6/mkspecs/win32-g++ -isystem C:/msys64/ucrt64/include/qt6/QtGui -std=gnu++20 -o CMakeFiles\\bankomat.dir\\prozor.cpp.obj -c C:\\Users\\Lazar\\OneDrive\\Desktop\\projekti\\bankomat\\prozor.cpp",
+  "file": "C:/Users/Lazar/OneDrive/Desktop/projekti/bankomat/prozor.cpp",
+  "output": "C:/Users/Lazar/OneDrive/Desktop/projekti/bankomat/build/CMakeFiles/bankomat.dir/prozor.cpp.obj"
+},
+{
+  "directory": "C:/Users/Lazar/OneDrive/Desktop/projekti/bankomat/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -isystem C:/msys64/ucrt64/include/qt6/QtWidgets -isystem C:/msys64/ucrt64/include/qt6 -isystem C:/msys64/ucrt64/include/qt6/QtCore -isystem C:/msys64/ucrt64/share/qt6/mkspecs/win32-g++ -isystem C:/msys64/ucrt64/include/qt6/QtGui -std=gnu++20 -o CMakeFiles\\bankomat.dir\\bankomat.cpp.obj -c C:\\Users\\Lazar\\OneDrive\\Desktop\\projekti\\bankomat\\bankomat.cpp",
+  "file": "C:/Users/Lazar/OneDrive/Desktop/projekti/bankomat/bankomat.cpp",
+  "output": "C:/Users/Lazar/OneDrive/Desktop/projekti/bankomat/build/CMakeFiles/bankomat.dir/bankomat.cpp.obj"
+}
+]

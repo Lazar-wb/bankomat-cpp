@@ -1,0 +1,3 @@
+C:/Users/Lazar/OneDrive/Desktop/projekti/bankomat/build/CMakeFiles/bankomat.dir
+C:/Users/Lazar/OneDrive/Desktop/projekti/bankomat/build/CMakeFiles/edit_cache.dir
+C:/Users/Lazar/OneDrive/Desktop/projekti/bankomat/build/CMakeFiles/rebuild_cache.dir
